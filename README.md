@@ -5,10 +5,11 @@ A desktop calculator built from scratch in Java Swing and Maven.
 ## Screenshots
 
 <p align="left">
-  <img src="Screenshots/dark.png" alt="Dark Mode" width="260" />
-  <img src="Screenshots/light.png" alt="light Mode" width="260" />
-  <img src="Screenshots/scientific.png" alt="Scientific Light Mode" width="410" />
+  <img src="Screenshots/dark.png" alt="Dark Mode" width="180" />
+  <img src="Screenshots/light.png" alt="light Mode" width="180" />
+  <img src="Screenshots/scientific.png" alt="Scientific Light Mode" width="300" />
 </p>
+
 ## Features
 - Standard & Scientific modes.
 - Live expression display and full keyboard support
